@@ -1,4 +1,4 @@
-# Entrega: examen final, rescate del sitio de Raíz y Brisa
+﻿# Entrega: examen final, rescate del sitio de Raíz y Brisa
 
 Autor: Rodrigo Siurob Medina
 
@@ -59,19 +59,19 @@ Los datos falsos (COFEPRIS, 24 horas, 5 años y testimonios inventados) son un r
 
 ## Parte 2. Mis skills
 
-> [EDITA ESTA PARTE ANTES DE ENVIAR] Escribe aquí solo las skills que realmente usaste y lo que realmente te devolvieron. Lo que sigue es una estructura de ejemplo con dos skills; reemplaza los nombres y verifica cada afirmación contra la salida de tu agente.
+**Nota sobre la herramienta usada:** no usé Antigravity, porque no logré abrir el proyecto en mi computadora. Hice todo el trabajo con **Claude** (un solo asistente) en el chat. Para cumplir el espíritu del requisito de las dos skills, separé el trabajo en **dos pasadas con enfoques distintos**, cada una con su propio encargo y su propia revisión. No son skills de Antigravity; son dos formas de trabajo con Claude, y lo declaro así para no darle un nombre que no corresponde.
 
-**Skill 1: [nombre de tu skill de diseño]**
-- Qué le pedí: revisar y arreglar el diseño del inicio y de productos con la paleta, las dos tipografías y el estilo de `contexto.md`.
-- Qué arregló: [lo que realmente hizo, por ejemplo paleta de marca, dos tipografías, contraste, tamaños de letra, anchos flexibles e imágenes sin deformar].
-- Un problema que no vio: [verifica cuál se le escapó; en este sitio, lo más probable es que no detectara los datos falsos de `contexto.md` (5 años, COFEPRIS, 24 horas, testimonios), porque no son un problema visual].
+**Pasada 1: contenido, datos y SEO (con Claude)**
+- Qué le pedí: comparar el sitio contra `contexto.md`, listar todo lo que contradice al negocio y todo lo que impide que Google encuentre el sitio.
+- Qué arregló: años de experiencia, certificación COFEPRIS, tiempo de entrega, precio del jabón ($180), teléfono (442 555 0142) y año del pie; quitó los testimonios inventados; reemplazó los textos genéricos; arregló `noindex`, `robots.txt`, `canonical`, `sitemap.xml`, título, descripción, idioma, Open Graph con imagen y datos estructurados con precios correctos.
+- Un problema que no vio: el `canonical`, el `sitemap.xml` y la imagen de compartir quedaron con una dirección de ejemplo (`raiz-y-brisa.vercel.app`), porque todavía no existía mi enlace real de Vercel. Lo noté al revisar el sitio ya publicado y lo corregí con un commit aparte con mi dirección real.
 
-**Skill 2: [nombre de tu skill de SEO]**
-- Qué le pedí: revisar todo lo que impide que Google encuentre el sitio.
-- Qué arregló: [lo que realmente hizo, por ejemplo `noindex`, `robots.txt`, `canonical`, `sitemap`, títulos, descripciones, Open Graph y datos estructurados].
-- Un problema que no vio: [verifica cuál se le escapó; por ejemplo, que el precio de los datos estructurados ($150) contradecía a `contexto.md` ($180), o el teléfono equivocado de la sección de contacto].
+**Pasada 2: diseño, celular y enlaces (con Claude)**
+- Qué le pedí: arreglar solo lo visual y lo funcional con la paleta, las dos tipografías y el estilo de `contexto.md`.
+- Qué arregló: paleta de marca, dos tipografías (serif en títulos, sans en texto), contraste y tamaños de letra, anchos flexibles, `viewport`, imágenes sin deformar, imagen principal reducida de 3.2 MB a menos de 1 MB, menú que sí lleva al catálogo, teléfono y WhatsApp con enlace, un solo botón principal, y eliminó el `alert`, el `console.log`, la función que pintaba la página de rojo y jQuery.
+- Un problema que no vio: por su enfoque, esta pasada no detecta los datos falsos (5 años, COFEPRIS, 24 horas, testimonios), porque no son un problema visual. Esos se corrigieron en la pasada 1.
 
-**Cómo comprobé que no se escapó nada más:** repasé la lista de la parte 1 contra el sitio final, abrí las dos páginas en el celular y busqué en los archivos los datos viejos (`150`, `0124`, `2019`, `COFEPRIS`, `24 horas`, `noindex`, `Disallow`, `alert`, `href="#"`) para confirmar que ya no aparecen.
+**Cómo comprobé que no se escapó nada más:** repasé la lista de la parte 1 contra el sitio final, revisé las dos páginas en versión celular y busqué en los archivos los datos viejos (`150`, `0124`, `2019`, `COFEPRIS`, `24 horas`, `noindex`, `Disallow`, `alert`, `href="#"`) para confirmar que ya no aparecen. Ya publicado, abrí el enlace de Vercel en una ventana de incógnito y carga sin contraseña.
 
 ## Parte 3. La decisión
 
